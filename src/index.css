@@ -1,0 +1,110 @@
+
+/* ==============================
+   Global Reset
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+/* ==============================
+   Dark Theme
+============================== */
+
+.app.dark-theme {
+    --bg-primary: #11101a;
+    --bg-secondary: #191725;
+    --bg-card: #211e30;
+
+    --text-primary: #f5f3fa;
+    --text-secondary: #b8b2c9;
+
+    --accent: #a970ff;
+    --accent-hover: #bd91ff;
+
+    --border: #332d45;
+
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+/* ==============================
+   Light Theme
+============================== */
+
+.app.light-theme {
+    --bg-primary: #f8f7fc;
+    --bg-secondary: #ffffff;
+    --bg-card: #ffffff;
+
+    --text-primary: #211a30;
+    --text-secondary: #625b70;
+
+    --accent: #8144d8;
+    --accent-hover: #6932bd;
+
+    --border: #e5deef;
+
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+/* ==============================
+   Application Defaults
+============================== */
+
+#root {
+    min-height: 100vh;
+}
+
+.app {
+    min-height: 100vh;
+    width: 100%;
+    font-size: 16px;
+    line-height: 1.6;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+    margin-top: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+::selection {
+    background-color: var(--accent);
+    color: #ffffff;
+}
